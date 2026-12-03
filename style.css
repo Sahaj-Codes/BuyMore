@@ -1,3 +1,4 @@
+
 * {
     border: 0;
     margin: 0;
@@ -180,4 +181,159 @@ footer {
   .buttons {
     flex-wrap: wrap;
   }
+}
+
+
+/* Home Page */
+
+.welcome {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #d9eeee;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+}
+
+.welcome p {
+    margin: 12px;
+    color: #334155;
+}
+
+.welcome button {
+    margin-top: 15px;
+}
+
+/* About Page */
+
+.about-section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border: 1px solid #cbdedd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.about-section h3 {
+    color: #164e63;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* Contact Page */
+
+.contact-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border: 1px solid #cbdedd;
+    border-radius: 8px;
+}
+
+.contact-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-section label {
+    color: #164e63;
+    font-weight: bold;
+}
+
+.contact-section input,
+.contact-section textarea {
+    border: 1px solid #cbdedd;
+    padding: 12px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section button {
+    width: fit-content;
+    margin-top: 10px;
+}
+
+/* Tablet Devices */
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .gridbox {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar2 a {
+        padding: 0 12px;
+    }
+}
+
+/* Small Screens */
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .gridbox {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .navbar2 a {
+        padding: 0 18px;
+    }
+}
+
+/* Dark Mode */
+
+.dark-mode .layout {
+    background-color: #0f172a;
+}
+
+.dark-mode main {
+    background-color: #0f172a;
+}
+
+.dark-mode main h2 {
+    color: white;
+}
+
+.dark-mode .product {
+    background-color: #1e293b;
+    color: white;
+}
+
+.dark-mode .product h3 {
+    color: #67e8f9;
+}
+
+.dark-mode .navbar2 {
+    background-color: #1e293b;
+}
+
+.dark-mode .navbar2 a {
+    color: white;
+}
+
+.dark-mode .welcome {
+    background-color: #1e293b;
+}
+
+.dark-mode .about-section {
+    background-color: #1e293b;
+    color: white;
+}
+
+.dark-mode .contact-section {
+    background-color: #1e293b;
+    color: white;
 }
